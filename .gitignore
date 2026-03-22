@@ -1,0 +1,7 @@
+.venv
+.pyuser
+.mplconfig
+.jupyter_data
+jupyter_runtime
+jupyter_config
+.ipython
